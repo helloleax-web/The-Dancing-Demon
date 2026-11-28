@@ -286,3 +286,16 @@ Kedua output adalah eksperimen lokal NON-CANON. Tidak ada aset binary yang diung
 
 Eksperimen baru menunjukkan tiga aksi berbeda tanpa kotak penjelasan atau balon dialog: Tavian menunjuk pilihan istilah, Seraphine memeriksa baris tabel, dan Ilyra hanya hadir melalui tangan/dokumen sumber. Ini memperbaiki masalah callout generatif dan menghindari penetapan wajah/rambut/tubuh Ilyra. Detail manset dan ruang masih NON-CANON. Status kandidat blocking, belum thumbnail final; PNG lokal belum diunggah sebagai binary repository asset.
 
+## Workflow blocking manual Panel 10.3 — 2026-11-28
+
+Setelah beberapa generasi komposisi penuh berulang kali mengarang detail karakter dan isi dokumen, Panel 10.3 beralih ke blocking manual terlebih dahulu.
+
+**Urutan visual yang harus dipertahankan:**
+1. Gestur pertanyaan Daren masuk dari tepi frame tanpa memperlihatkan identitas visualnya.
+2. Tavian merujuk bagian dokumen yang sedang diperiksa.
+3. Seraphine mengembalikan fokus pada batas informasi dokumen; gesturnya harus mengomunikasikan kehati-hatian metodologis, bukan penolakan atau konflik.
+
+**Larangan:** diagram/simbol baru, gambar reruntuhan, jubah/pemakai/efek, luka/perisai, atau teks/kutipan sumber rekaan.
+
+**Tahap berikut:** gunakan blocking manual sebagai kerangka. Setelah urutan disetujui secara visual, ganti figur placeholder Tavian dan Seraphine dengan referensi desain CANON secara terkontrol; Daren tetap anonim sampai desain visualnya ditetapkan. Blocking manual tidak otomatis menjadi thumbnail yang diterima.
+
