@@ -407,3 +407,14 @@ Dua eksperimen baru ditolak: generator menambahkan kacamata pada Tavian, ornamen
 - Status: blocking manual NON-CANON, belum thumbnail diterima; PNG lokal belum diunggah ke repository.
 - Total eksperimen tercatat 39 (38 sebelumnya + 1 blocking manual); thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0.
 
+### Manual Blocking Panel 10.3 — v2 — 2026-11-28
+
+- Blocking manual v2 dibuat pada 1600 × 900.
+- Tavian: siluet skematis dengan rambut pendek gelap, pakaian kerja berlapis dan sabuk alat.
+- Seraphine: siluet skematis dengan rambut sebahu terikat, mantel berkerah tinggi dan sabuk dokumentasi.
+- Daren: hanya tangan anonim.
+- Dokumen: pseudo-teks tanpa diagram/simbol.
+- Status: kandidat blocking NON-CANON, belum thumbnail final; PNG lokal belum diunggah ke repository.
+- Total eksperimen tercatat 39; thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0.
+- Tidak ada perubahan CANON.
+
