@@ -399,3 +399,11 @@ Eksperimen terbaru menghilangkan diagram/simbol pada dokumen dan membatasi Daren
 
 Dua eksperimen baru ditolak: generator menambahkan kacamata pada Tavian, ornamen pada kostum Seraphine, dan gestur Seraphine tetap terlalu umum. Daren hanya terlihat sebagai tangan, tetapi detail lengan masih tidak perlu. Total eksperimen lokal tercatat 38; thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0. Keputusan produksi: hentikan iterasi prompt komposisi penuh; gunakan blocking manual/crop/pose sederhana agar detail karakter CANON tidak terus berubah.
 
+### Blocking manual Panel 10.3 — 2026-11-28
+
+- Satu blocking manual skematis dibuat pada 1600 × 900: Daren hanya melalui gestur tangan anonim; Tavian merujuk dokumen; Seraphine mengarahkan perhatian kembali ke sumber.
+- Dokumen hanya berupa baris placeholder tanpa diagram/simbol.
+- Hasil ini menguji staging, bukan desain karakter, kostum, ruang, atau rendering final. Figur Tavian/Seraphine masih placeholder dan perlu disesuaikan dengan Character Bible pada tahap berikutnya.
+- Status: blocking manual NON-CANON, belum thumbnail diterima; PNG lokal belum diunggah ke repository.
+- Total eksperimen tercatat 39 (38 sebelumnya + 1 blocking manual); thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0.
+
