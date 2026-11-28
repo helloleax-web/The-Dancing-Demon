@@ -395,3 +395,7 @@ Dua eksperimen baru menggunakan gestur tangan Daren dari tepi frame, tanpa wajah
 
 Eksperimen terbaru menghilangkan diagram/simbol pada dokumen dan membatasi Daren ke tangan anonim. Namun kostum Tavian dan Seraphine masih memiliki ornamen generatif di luar Character Bible; gestur Seraphine belum cukup spesifik. Status kandidat blocking NON-CANON, belum thumbnail diterima. Total eksperimen lokal tercatat 36; ilustrasi final 0; binary PNG repository 0.
 
+### Eksperimen Panel 10.3 — kostum dan gestur — 2026-11-28
+
+Dua eksperimen baru ditolak: generator menambahkan kacamata pada Tavian, ornamen pada kostum Seraphine, dan gestur Seraphine tetap terlalu umum. Daren hanya terlihat sebagai tangan, tetapi detail lengan masih tidak perlu. Total eksperimen lokal tercatat 38; thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0. Keputusan produksi: hentikan iterasi prompt komposisi penuh; gunakan blocking manual/crop/pose sederhana agar detail karakter CANON tidak terus berubah.
+
