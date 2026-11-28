@@ -167,3 +167,13 @@ Eksperimen ini berhasil menghilangkan diagram/simbol tambahan dari halaman yang 
 
 **Keputusan:** studi blocking yang lebih baik untuk urutan Daren → Tavian → Seraphine, tetapi belum thumbnail final. Detail kostum generatif tidak boleh dijadikan rujukan. File lokal, binary belum diunggah; tidak ada perubahan CANON.
 
+## Eksperimen kostum dan gestur Panel 10.3 — 2026-11-28
+
+Dua eksperimen lanjutan dibuat untuk menyesuaikan kostum Tavian/Seraphine dan memperjelas respons Seraphine. Keduanya masih tidak layak diterima:
+- Generator menambahkan kacamata pada Tavian, yang tidak tercantum dalam Character Bible.
+- Kostum Seraphine tetap diberi detail ornamen generatif yang tidak disahkan.
+- Gestur Seraphine masih berupa gestur bicara/penjelasan umum, belum secara spesifik merujuk batas informasi pada sumber yang diperiksa.
+- Daren tetap hanya muncul sebagai tangan, tetapi lengan/mansetnya masih mengunci detail yang tidak perlu.
+
+**Keputusan:** kedua eksperimen ditolak sebagai thumbnail. Tidak ada perubahan CANON dan tidak ada PNG binary yang diunggah. Pola prompt yang sama tidak akan diulang; produksi Panel 10.3 perlu beralih ke blocking manual berbasis crop/pose sederhana, dengan wajah dan kostum tidak digenerasikan ulang.
+
