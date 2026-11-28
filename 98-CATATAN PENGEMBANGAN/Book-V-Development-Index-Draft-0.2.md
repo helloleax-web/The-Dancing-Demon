@@ -418,3 +418,12 @@ Dua eksperimen baru ditolak: generator menambahkan kacamata pada Tavian, ornamen
 - Total eksperimen tercatat 39; thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0.
 - Tidak ada perubahan CANON.
 
+### Manual blocking Panel 10.3 — versi 3 — 2026-11-28
+
+- File lokal: `scene10_panel10-3_manual_blocking_v3.png`, 1600 × 900.
+- Dokumen menjadi pusat perhatian; Tavian menunjuk satu baris; Seraphine mengarahkan alat tulis ke batas dokumen; Daren hanya tangan anonim.
+- Tidak ada diagram/simbol atau kutipan rekaan. Tulisan dokumen placeholder.
+- V3 adalah kandidat blocking yang lebih kuat, tetapi tetap NON-CANON dan belum thumbnail final/diterima kreator.
+- Total eksperimen lokal tercatat 39; thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0.
+- Tidak ada perubahan CANON.
+
