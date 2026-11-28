@@ -222,3 +222,11 @@ Urutan Daren bertanya → Tavian merujuk baris sumber → Seraphine membatasi ja
 
 **Keputusan:** kandidat blocking v3 lebih kuat daripada v1/v2, NON-CANON, belum thumbnail final, dan belum diterima kreator. File PNG lokal; binary belum diunggah ke repository. Tidak ada perubahan CANON.
 
+## Rough manga line-art treatment Panel 10.3 — 2026-11-28
+
+**Output lokal:** `/mnt/data/scene10_panel10-3_manual_rough_manga_lineart_v1.png` (1600 × 900).
+
+Versi ini dibuat dari blocking manual v3 melalui konversi monokrom, penajaman kontur, peningkatan kontras, dan tekstur screentone ringan. Karena bersumber dari blocking yang sudah dikendalikan, posisi Daren anonim, arah rujukan Tavian, dan penandaan batas sumber oleh Seraphine tetap konsisten. Ini adalah treatment visual atas blocking, bukan ilustrasi karakter final atau gambar tangan penuh.
+
+**Batas:** bentuk figur masih skematis; detail wajah, anatomi, kostum, properti, dan lingkungan tidak boleh dianggap final. Dokumen tetap berupa garis pseudo-text, bukan kutipan sumber. Status NON-CANON; kandidat untuk evaluasi gaya/kontras saja. PNG lokal, belum diunggah sebagai binary.
+
