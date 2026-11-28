@@ -299,3 +299,9 @@ Setelah beberapa generasi komposisi penuh berulang kali mengarang detail karakte
 
 **Tahap berikut:** gunakan blocking manual sebagai kerangka. Setelah urutan disetujui secara visual, ganti figur placeholder Tavian dan Seraphine dengan referensi desain CANON secara terkontrol; Daren tetap anonim sampai desain visualnya ditetapkan. Blocking manual tidak otomatis menjadi thumbnail yang diterima.
 
+## Manual Blocking Panel 10.3 — v2 — 2026-11-28
+
+File lokal `scene10_panel10-3_manual_blocking_v2.png` (1600 × 900) dibuat secara manual. Tavian dan Seraphine kini memakai siluet skematis yang mengacu pada batas desain Character Bible; Daren hanya tangan anonim. Dokumen hanya berupa baris pseudo-teks tanpa diagram/simbol. Gestur Seraphine diarahkan ke dokumen untuk menghindari kesan menghentikan percakapan.
+
+Ini tetap schematic blocking, bukan ilustrasi final. Detail anatomi/wajah, tangan Daren, lingkungan, rendering, dan rasio tetap NON-CANON. PNG belum diunggah sebagai binary. Thumbnail belum diterima; tidak ada perubahan CANON.
+
