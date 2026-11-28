@@ -192,3 +192,17 @@ Blocking manual ini menggantikan iterasi generasi adegan penuh. Tujuannya hanya 
 
 Tidak ada perubahan CANON. PNG dibuat lokal dan belum diunggah sebagai binary repository asset.
 
+## Manual Blocking Panel 10.3 — v2 — 2026-11-28
+
+**Output lokal:** `/mnt/data/scene10_panel10-3_manual_blocking_v2.png` (1600 × 900).
+
+Versi ini mengganti placeholder generik v1 dengan siluet skematis yang mengambil batas visual dari Character Bible:
+- **Tavian:** rambut pendek gelap, lapisan tunik kerja dan mantel perjalanan pendek, sabuk alat; gestur menunjuk baris dokumen. Bentuk masih skematis dan belum menetapkan detail wajah/anatomi.
+- **Seraphine:** rambut gelap sebahu yang diikat, mantel peneliti berkerah tinggi, lapisan dalam sederhana dan sabuk dokumentasi; gestur diarahkan kembali ke dokumen, bukan telapak penolak.
+- **Daren:** hanya tangan anonim di tepi frame; tidak ada wajah, rambut, tubuh, atau kostum yang ditetapkan.
+- **Dokumen:** baris pseudo-teks saja; tanpa diagram, simbol, kutipan, atau teks sumber baru.
+
+**Batas:** ini blocking manual skematis, bukan ilustrasi karakter final. Detail wajah, anatomi, tangan Daren, ruang arsip, meja, rak, rendering, palet keseluruhan, dan rasio halaman tetap NON-CANON. Siluet karakter hanya mengikuti prinsip umum Character Bible; belum menggantikan desain final. File PNG lokal dan tidak diunggah sebagai binary repository asset.
+
+**Status:** kandidat blocking untuk review internal; belum thumbnail final dan belum diterima kreator. Tidak ada perubahan CANON.
+
