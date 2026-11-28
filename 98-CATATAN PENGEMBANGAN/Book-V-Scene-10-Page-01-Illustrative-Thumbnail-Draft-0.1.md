@@ -177,3 +177,18 @@ Dua eksperimen lanjutan dibuat untuk menyesuaikan kostum Tavian/Seraphine dan me
 
 **Keputusan:** kedua eksperimen ditolak sebagai thumbnail. Tidak ada perubahan CANON dan tidak ada PNG binary yang diunggah. Pola prompt yang sama tidak akan diulang; produksi Panel 10.3 perlu beralih ke blocking manual berbasis crop/pose sederhana, dengan wajah dan kostum tidak digenerasikan ulang.
 
+## Blocking manual Panel 10.3 — 2026-11-28
+
+**Output lokal:** `/mnt/data/scene10_panel10-3_manual_blocking_v1.png` (1600 × 900).
+
+Blocking manual ini menggantikan iterasi generasi adegan penuh. Tujuannya hanya menguji urutan dan arah perhatian, bukan menetapkan desain visual final.
+
+- **Daren:** hanya gestur tangan anonim dari sisi kiri; tidak ada wajah, tubuh, kostum, usia visual, atau aksesori yang ditetapkan.
+- **Tavian:** figur placeholder yang mengarahkan perhatian ke dokumen. Ini belum cukup rinci untuk mengesahkan kesesuaian kostum dengan Character Bible.
+- **Seraphine:** figur placeholder dengan tangan diarahkan kembali ke dokumen, bukan pose menghentikan percakapan. Gestur ini dimaksudkan untuk menunjukkan bahwa jawaban dibatasi oleh sumber yang sedang diperiksa.
+- **Dokumen:** hanya baris placeholder tanpa diagram, simbol, kutipan, atau teks sumber rekaan.
+
+**Evaluasi:** urutan Daren → Tavian → Seraphine dan fokus pada dokumen terbaca. Namun anatomi, pakaian, lingkungan, dan detail figur Tavian/Seraphine masih skematis serta belum mengikuti detail Character Bible secara memadai. Karena itu ini adalah blocking manual NON-CANON, bukan thumbnail final.
+
+Tidak ada perubahan CANON. PNG dibuat lokal dan belum diunggah sebagai binary repository asset.
+
