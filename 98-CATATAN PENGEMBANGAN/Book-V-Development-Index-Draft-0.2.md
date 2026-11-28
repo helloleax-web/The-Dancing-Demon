@@ -427,3 +427,11 @@ Dua eksperimen baru ditolak: generator menambahkan kacamata pada Tavian, ornamen
 - Total eksperimen lokal tercatat 39; thumbnail diterima 0; ilustrasi final 0; binary PNG repository 0.
 - Tidak ada perubahan CANON.
 
+### Panel 10.3 — rough manga line-art v1
+
+- Sumber: blocking manual v3.
+- Treatment: monokrom, kontur/kontras diperkuat, screentone ringan.
+- Fungsi: evaluasi gaya dan keterbacaan, bukan finalisasi desain karakter.
+- Output lokal: `scene10_panel10-3_manual_rough_manga_lineart_v1.png`, 1600 × 900.
+- Status: NON-CANON; belum thumbnail diterima; PNG belum diunggah sebagai binary repository asset.
+
