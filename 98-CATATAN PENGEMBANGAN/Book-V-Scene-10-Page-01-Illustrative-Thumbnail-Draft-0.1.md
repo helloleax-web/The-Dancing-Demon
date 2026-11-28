@@ -206,3 +206,19 @@ Versi ini mengganti placeholder generik v1 dengan siluet skematis yang mengambil
 
 **Status:** kandidat blocking untuk review internal; belum thumbnail final dan belum diterima kreator. Tidak ada perubahan CANON.
 
+## Manual blocking Panel 10.3 — versi 3 — 2026-11-28
+
+**Output lokal:** `/mnt/data/scene10_panel10-3_manual_blocking_v3.png` (1600 × 900).
+
+### Perubahan dari v2
+- Dokumen sumber ditempatkan sebagai pusat perhatian dengan baris tulisan placeholder saja; tidak ada diagram, ikon, atau simbol.
+- Jari Tavian diarahkan langsung ke satu baris pada dokumen, sehingga aksi merujuk sumber terbaca lebih jelas.
+- Seraphine mengarahkan alat tulis ke batas/margin dokumen, bukan mengangkat telapak seperti menghentikan percakapan. Gestur dimaksudkan sebagai pembatasan kesimpulan pada isi sumber.
+- Daren tetap hanya berupa tangan anonim yang masuk dari tepi kiri, tanpa wajah, kostum, manset, atau ciri identitas.
+- Siluet Tavian memakai bentuk rambut pendek dan pakaian kerja berlapis; Seraphine memakai mantel berkerah tinggi dan rambut sebahu yang diikat. Detail tetap skematis dan tidak mengesahkan fitur baru.
+
+### Evaluasi
+Urutan Daren bertanya → Tavian merujuk baris sumber → Seraphine membatasi jawaban kini lebih terbaca. Namun ini masih blocking skematis; proporsi, anatomi tangan, wajah, dan detail pakaian belum setara dengan desain karakter final. Tulisan dokumen adalah placeholder, bukan kutipan manuskrip.
+
+**Keputusan:** kandidat blocking v3 lebih kuat daripada v1/v2, NON-CANON, belum thumbnail final, dan belum diterima kreator. File PNG lokal; binary belum diunggah ke repository. Tidak ada perubahan CANON.
+
