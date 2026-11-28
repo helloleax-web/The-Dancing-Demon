@@ -20,6 +20,7 @@ Seluruh naskah interpretasi Prasasti I–XIII yang berstatus CANON berada di [`0
 - [Canon Audit Report](99-ADMIN/Canon-Audit-Report-2026-11-18.md) — hasil audit konsistensi dan status temuan.
 - [Repository Maintenance Report](99-ADMIN/Repository-Maintenance-Report-2026-11-18.md) — catatan koreksi dokumentasi atlas dan matriks worldbuilding.
 - [Editorial and Repository Maintenance Policy](99-ADMIN/Editorial-Maintenance-Policy.md) — standar pemeliharaan dan pengembangan.
+- [Work Continuity Protocol](99-ADMIN/WORK-CONTINUITY-PROTOCOL.md) — protokol wajib agar chat baru melanjutkan pekerjaan tanpa kehilangan keputusan atau mengulang pekerjaan.
 - [Character Development Dossier — Draft 0.1](98-CATATAN%20PENGEMBANGAN/Character-Development-Dossier-Draft-0.1.md) — proposal pengembangan karakter.
 - [Book I Scene Outline — Draft 0.1](98-CATATAN%20PENGEMBANGAN/Book-I-Scene-Outline-Draft-0.1.md) — rancangan adegan Buku I.
 - [Location & Organization Dossier — Draft 0.1](98-CATATAN%20PENGEMBANGAN/Location-Organization-Development-Dossier-Draft-0.1.md) — proposal lokasi dan organisasi.
@@ -29,7 +30,6 @@ Seluruh naskah interpretasi Prasasti I–XIII yang berstatus CANON berada di [`0
 - [Plate–Continent Relationship Framework V0.1](98-CATATAN%20PENGEMBANGAN/Plate-Continent-Relationship-Framework-V0.1.md) — aturan aktif hubungan benua dan lempeng; NON-CANON.
 - [Continental–Plate Overlay R0.1](98-CATATAN%20PENGEMBANGAN/Continental-Plate-Overlay-R0.1.md) — overlay identitas awal.
 - [Continental–Plate Overlay R0.2](98-CATATAN%20PENGEMBANGAN/Continental-Plate-Overlay-R0.2.md) — kandidat registrasi kompak dari 3.000 rotasi sampel; NON-CANON.
-- `README.md` — panduan repository.
 
 ## Jalur baca
 1. Mulai dari [README repository](README.md) untuk gambaran struktur.
@@ -39,6 +39,7 @@ Seluruh naskah interpretasi Prasasti I–XIII yang berstatus CANON berada di [`0
 5. Gunakan [Worldbuilding Coverage Matrix](98-CATATAN%20PENGEMBANGAN/Worldbuilding-Coverage-Matrix.md) untuk melihat cakupan, kekosongan, dan urutan pengembangan yang direkomendasikan.
 6. Perlakukan `98-CATATAN PENGEMBANGAN/` sebagai materi pengembangan yang belum otomatis menjadi CANON.
 7. Gunakan kebijakan editorial untuk memahami cara perubahan, usulan, dan keputusan dicatat.
+8. Sebelum melanjutkan pekerjaan di chat baru, ikuti [Work Continuity Protocol](99-ADMIN/WORK-CONTINUITY-PROTOCOL.md).
 
 ## Catatan
 Dokumen sumber dipertahankan berdasarkan arsip ZIP sebelumnya; dokumen pengembangan dan administrasi baru ditambahkan secara terpisah serta diberi status yang jelas. Tidak ada materi yang dipromosikan menjadi CANON hanya karena dipindahkan, diganti nama, atau ditautkan. Paket ini tidak memuat ulang `00-CORE/`. Nama folder pada daftar di atas mengikuti path yang tersedia di repository.
