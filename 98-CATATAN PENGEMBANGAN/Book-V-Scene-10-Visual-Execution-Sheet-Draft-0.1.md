@@ -305,3 +305,15 @@ File lokal `scene10_panel10-3_manual_blocking_v2.png` (1600 × 900) dibuat secar
 
 Ini tetap schematic blocking, bukan ilustrasi final. Detail anatomi/wajah, tangan Daren, lingkungan, rendering, dan rasio tetap NON-CANON. PNG belum diunggah sebagai binary. Thumbnail belum diterima; tidak ada perubahan CANON.
 
+## Manual blocking Panel 10.3 — versi 3 — 2026-11-28
+
+Rujukan lokal: `/mnt/data/scene10_panel10-3_manual_blocking_v3.png` (1600 × 900), status NON-CANON.
+
+- Daren hanya tangan anonim dari tepi kiri; tidak ada wajah, pakaian, manset, atau ciri identitas.
+- Tavian menunjuk langsung satu baris pada dokumen sumber.
+- Seraphine mengarahkan alat tulis ke batas/margin dokumen untuk menunjukkan bahwa jawabannya dibatasi oleh sumber yang sedang diperiksa.
+- Dokumen hanya berisi garis tulisan placeholder; jangan mengubahnya menjadi diagram, simbol, atau kutipan rekaan.
+- Gestur adalah blocking fungsional, bukan dialog atau perubahan isi manuskrip.
+
+V3 lebih kuat sebagai kandidat blocking dibanding v1/v2, tetapi tetap skematis dan belum thumbnail final. Jangan mengesahkan anatomi, detail kostum, wajah, ruangan, atau rasio 16:9 sebagai CANON. Tidak ada perubahan CANON dan binary PNG belum diunggah ke repository.
+
