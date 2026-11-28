@@ -317,3 +317,7 @@ Rujukan lokal: `/mnt/data/scene10_panel10-3_manual_blocking_v3.png` (1600 × 900
 
 V3 lebih kuat sebagai kandidat blocking dibanding v1/v2, tetapi tetap skematis dan belum thumbnail final. Jangan mengesahkan anatomi, detail kostum, wajah, ruangan, atau rasio 16:9 sebagai CANON. Tidak ada perubahan CANON dan binary PNG belum diunggah ke repository.
 
+## Panel 10.3 — tahap rough line-art
+
+Rough manga line-art v1 dibuat dengan mengolah blocking manual v3 menjadi monokrom berkontras, kontur tegas, dan screentone ringan. Ini menjaga komposisi dan menghindari generasi ulang identitas karakter, tetapi figur tetap skematis. Jangan perlakukan sebagai desain final atau thumbnail yang diterima. Daren tetap anonim; isi dokumen placeholder; tidak ada perubahan CANON. Binary PNG belum diunggah.
+
