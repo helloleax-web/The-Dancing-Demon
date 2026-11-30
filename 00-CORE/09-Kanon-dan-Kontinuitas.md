@@ -48,6 +48,15 @@ batas informasi yang belum boleh diisi.
     dalam dokumen Sistem Mana.
 -   Prolog asal-usul LEAX merupakan proyek terpisah dari cerita utama.
 
+
+## Catatan lintas proyek — LEAX (NON-CANON)
+
+- Model Bootstrap Paradox kekuatan LEAX tercatat sebagai CATATAN PENGEMBANGAN / NON-CANON di [LEAX Bootstrap Paradox Cross-Project Note](../98-CATATAN%20PENGEMBANGAN/LEAX-Bootstrap-Paradox-Cross-Project-Note.md).
+- Dalam model tersebut, kekuatan LEAX adalah satu eksistensi yang sama sepanjang closed causal loop, tanpa titik penciptaan pertama; bukan salinan atau duplikasi; dan kembali ke Bumi sebagai bagian loop.
+- Mekanisme loop belum ditentukan. Catatan ini tidak mengubah fakta CANON bahwa keadaan LEAX setelah Great War masih belum diketahui.
+- MMORPG buatan LEAX dan kesamaannya dengan Avarra tidak otomatis terlibat dalam loop.
+- Jangan mempromosikan model ini menjadi CANON atau mengisi mekanismenya tanpa persetujuan kreator.
+
 ## Hal yang belum ditentukan
 
 -   Jarak waktu antara kehancuran Bumi dan era cerita.
