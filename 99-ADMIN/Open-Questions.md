@@ -26,6 +26,10 @@ Dokumen ini mencatat hal yang belum ditentukan. Pertanyaan terbuka dapat dikemba
 - Alasan serta keadaan menghilang setelah Great War.
 - Hubungan dengan 13 Prasasti.
 
+
+- Model Bootstrap Paradox kekuatan LEAX: satu eksistensi yang sama dalam closed causal loop tanpa titik penciptaan pertama; mekanisme, kronologi, dan kaitan dengan peristiwa setelah Great War belum ditentukan. Catatan pengembangan NON-CANON: `98-CATATAN PENGEMBANGAN/LEAX-Bootstrap-Paradox-Cross-Project-Note.md`.
+- Apakah dan bagaimana kekuatan LEAX kembali ke Bumi sebagai bagian loop; jangan menganggap MMORPG Avarra terlibat.
+
 ## Sistem kekuatan
 - Apakah model mana core dan mana circuit diterima sebagai bagian dari sistem.
 - Metode penggunaan mana, sumber kemampuan, jenis artefak, dan tingkatan penguasaan yang diusulkan.
