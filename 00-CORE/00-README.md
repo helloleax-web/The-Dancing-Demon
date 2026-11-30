@@ -46,6 +46,8 @@ Dokumen berikut merupakan draft NON-CANON dan tidak menggantikan Bible rujukan:
 - [Continental–Plate Overlay R0.1](../98-CATATAN%20PENGEMBANGAN/Continental-Plate-Overlay-R0.1.md) — overlay identitas awal.
 - [Continental–Plate Overlay R0.2](../98-CATATAN%20PENGEMBANGAN/Continental-Plate-Overlay-R0.2.md) — kandidat registrasi kompak dari 3.000 rotasi sampel; NON-CANON.
 
+- [LEAX — Bootstrap Paradox Cross-Project Note](../98-CATATAN%20PENGEMBANGAN/LEAX-Bootstrap-Paradox-Cross-Project-Note.md) — catatan lintas proyek NON-CANON tentang model closed causal loop kekuatan LEAX.
+
 ## Status informasi
 
 -   **CANON** --- telah ditetapkan kreator.
