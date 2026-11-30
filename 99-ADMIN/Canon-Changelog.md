@@ -775,3 +775,11 @@ Matriks rotasi R0.2 diperiksa ulang dan diperbaiki agar ortogonal (deviasi maksi
 - **Arsip pengembangan:** Character Development Dossier diperjelas sebagai arsip NON-CANON; hanya materi yang sudah dipindahkan ke dokumen CANON yang berlaku sebagai kanon.
 - **Dokumen yang diperbarui:** `01-CANON/Character-Bible.md`, `01-CANON/Location-Bible.md`, `01-CANON/Organization-Bible.md`, dan `98-CATATAN PENGEMBANGAN/Character-Development-Dossier-Draft-0.1.md`.
 - **Retcon:** Tidak. Perubahan ini memperjelas status dokumentasi dan batas pengesahan; tidak menambahkan biografi, hubungan, lokasi, organisasi, atau lore baru.
+
+## Catatan pengembangan lintas proyek — 2026-11-30 (NON-CANON)
+
+- **Topik:** Model Bootstrap Paradox kekuatan LEAX.
+- **Keputusan pengembangan:** Menambahkan catatan lintas proyek yang menyatakan kekuatan LEAX sebagai satu eksistensi yang sama sepanjang closed causal loop tanpa titik penciptaan pertama; bukan salinan/duplikasi; dan kembali ke Bumi sebagai bagian loop. Mekanisme lengkap tidak ditentukan.
+- **Batas:** MMORPG buatan LEAX dan kesamaan dunia game dengan Avarra tidak otomatis terlibat dalam loop. Keadaan LEAX setelah Great War tetap belum menjadi fakta CANON baru.
+- **Dokumen yang diperbarui:** `98-CATATAN PENGEMBANGAN/LEAX-Bootstrap-Paradox-Cross-Project-Note.md`, `00-CORE/09-Kanon-dan-Kontinuitas.md`, `99-ADMIN/Open-Questions.md`, dan `00-CORE/00-README.md`.
+- **Status:** CATATAN PENGEMBANGAN / NON-CANON. Bukan pengesahan CANON dan bukan retcon.
