@@ -26,6 +26,7 @@ Seluruh naskah interpretasi Prasasti I–XIII yang berstatus CANON berada di [`0
 - [Location & Organization Dossier — Draft 0.1](98-CATATAN%20PENGEMBANGAN/Location-Organization-Development-Dossier-Draft-0.1.md) — proposal lokasi dan organisasi.
 - [Eight-Book Series Architecture — Draft 0.1](98-CATATAN%20PENGEMBANGAN/Eight-Book-Series-Architecture-Draft-0.1.md) — arsitektur pengembangan delapan buku.
 - [Mystery & Foreshadowing Ledger — Draft 0.1](98-CATATAN%20PENGEMBANGAN/Mystery-and-Foreshadowing-Ledger-Draft-0.1.md) — pengelolaan misteri dan petunjuk.
+- [LEAX Prequel — Cross-Project Continuity Note — Draft 0.1](98-CATATAN%20PENGEMBANGAN/LEAX-Prequel-Cross-Project-Continuity-Note-Draft-0.1.md) — hipotesis prekuel LEAX dan audit kompatibilitasnya terhadap CANON The Dancing Demon; seluruh isinya NON-CANON.
 - [Plate Geometry V1.0-R — Validation Report](98-CATATAN%20PENGEMBANGAN/World-Plate-Geometry-V1.0-R-Validation.md) — baseline geometri lempeng matematis yang dapat direproduksi; NON-CANON.
 - [Plate–Continent Relationship Framework V0.1](98-CATATAN%20PENGEMBANGAN/Plate-Continent-Relationship-Framework-V0.1.md) — aturan aktif hubungan benua dan lempeng; NON-CANON.
 - [Continental–Plate Overlay R0.1](98-CATATAN%20PENGEMBANGAN/Continental-Plate-Overlay-R0.1.md) — overlay identitas awal.
