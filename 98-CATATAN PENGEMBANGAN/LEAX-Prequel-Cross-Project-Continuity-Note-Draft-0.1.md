@@ -205,3 +205,27 @@ The CANON series framework emphasizes incomplete evidence, gradual discovery, an
 7. What is the timing and structure of the gradual reveal of LEAX's Earth identity in the prequel?
 
 **Continuity rule:** All creator answers in Sections 8–10 remain CATATAN PENGEMBANGAN / NON-CANON. They refine intended direction but do not change any CANON document or resolve any previously protected mystery.
+
+
+## 11. Creator's clarification — nature of the power's bootstrap loop
+
+**Status: CATATAN PENGEMBANGAN / NON-CANON**
+
+The creator clarified the intended model by comparing it to the bootstrap-loop nature of Shizu's mask in *That Time I Got Reincarnated as a Slime* (Tensura).
+
+The clarification means:
+
+- The power is one and the same continuous existence throughout the closed causal loop.
+- It is not a first/original version followed by copies or duplicates.
+- It does not have an identifiable first creation point outside the loop.
+- Its existence is self-contained in the causal loop: the loop accounts for the power's presence without supplying an external first origin.
+- The power itself is what participates in the loop; this is not merely a story about LEAX copying, recreating, or handing the power to another owner.
+
+**Boundaries still OPEN:**
+
+- The exact sequence of events that constitutes the loop.
+- How the power's return to Earth occurs within that loop.
+- Whether the force/entity that transfers LEAX and the power are connected.
+- Whether the MMORPG has any causal role in the loop (do not assume that it does).
+
+This clarification refines the intended bootstrap model but remains NON-CANON development material. It does not establish a detailed timeline or authorize a change to any CANON document.
